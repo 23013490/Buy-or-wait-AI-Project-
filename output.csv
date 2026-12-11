@@ -1,0 +1,251 @@
+request_id,amount_safe_to_pay,affordability_status,recommended_payment_method,payment_plan,earliest_date_for_full_payment,spending_changes_needed,decision_explanation
+request_26,15656000.0,affordable_now,full_payment,2025-08-03:15656000.0,2025-08-03,none,Pay IDR 15 656 000.00 today. The forecast keeps the minimum balance protected.
+request_27,6670.0,affordable_now,full_payment,2026-07-05:6670.0,2026-07-05,none,Pay ZAR 6 670.00 today. The forecast keeps the minimum balance protected.
+request_28,1188.99,affordable_later,wait,2024-07-07:1302.4,2024-07-07,none,Wait until 2024-07-07 to pay the full amount without breaching the minimum balance.
+request_29,51524.0,affordable_now,full_payment,2025-11-04:51524.0,2025-11-04,none,Pay ZAR 51 524.00 today. The forecast keeps the minimum balance protected.
+request_30,775.2,affordable_with_plan,installments,2026-04-06:268.74|2026-05-06:268.74|2026-06-05:268.74,2026-04-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_31,18164000.0,affordable_now,full_payment,2024-09-03:18164000.0,2024-09-03,none,Pay IDR 18 164 000.00 today. The forecast keeps the minimum balance protected.
+request_32,40018.0,affordable_now,full_payment,2025-02-05:40018.0,2025-02-05,none,Pay ZAR 40 018.00 today. The forecast keeps the minimum balance protected.
+request_33,118000.0,affordable_now,full_payment,2026-01-07:118000.0,2026-01-07,none,Pay INR 118 000.00 today. The forecast keeps the minimum balance protected.
+request_34,129400.0,affordable_now,full_payment,2024-12-04:129400.0,2024-12-04,none,Pay INR 129 400.00 today. The forecast keeps the minimum balance protected.
+request_35,190819.92,affordable_later,wait,2025-11-29:212000.0,2025-11-29,none,Wait until 2025-11-29 to pay the full amount without breaching the minimum balance.
+request_36,2264.02,not_affordable,not_recommended,none,2026-10-01,none,Wait until 2026-10-01 to pay the full amount without breaching the minimum balance.
+request_37,14649000.0,affordable_now,full_payment,2024-03-05:14649000.0,2024-03-05,none,Pay IDR 14 649 000.00 today. The forecast keeps the minimum balance protected.
+request_38,574.57,not_affordable,not_recommended,none,2025-11-05,none,Wait until 2025-11-05 to pay the full amount without breaching the minimum balance.
+request_39,208600.0,affordable_now,full_payment,2026-04-04:208600.0,2026-04-04,none,Pay INR 208 600.00 today. The forecast keeps the minimum balance protected.
+request_40,1290.3,affordable_now,full_payment,2024-06-06:1290.3,2024-06-06,none,Pay EUR 1 290.30 today. The forecast keeps the minimum balance protected.
+request_41,37307340.74,affordable_later,wait,2025-11-15:38760000.0,2025-11-15,none,Wait until 2025-11-15 to pay the full amount without breaching the minimum balance.
+request_42,52100.0,affordable_now,full_payment,2026-01-05:52100.0,2026-01-05,none,Pay INR 52 100.00 today. The forecast keeps the minimum balance protected.
+request_43,28082959.24,affordable_later,wait,2024-11-06:43339000.0,2024-11-06,none,Wait until 2024-11-06 to pay the full amount without breaching the minimum balance.
+request_44,95800.0,affordable_now,full_payment,2025-02-04:95800.0,2025-02-04,none,Pay INR 95 800.00 today. The forecast keeps the minimum balance protected.
+request_45,14189500.49,affordable_later,wait,2026-09-04:21983000.0,2026-09-04,none,Wait until 2026-09-04 to pay the full amount without breaching the minimum balance.
+request_46,49450.0,affordable_with_plan,installments,2024-12-03:25714.0|2024-12-31:25714.0,2024-12-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_47,38114000.0,affordable_now,full_payment,2025-05-05:38114000.0,2025-05-05,none,Pay IDR 38 114 000.00 today. The forecast keeps the minimum balance protected.
+request_48,45700.0,affordable_now,full_payment,2026-07-25:45700.0,2026-07-25,none,Pay INR 45 700.00 today. The forecast keeps the minimum balance protected.
+request_49,34146941.67,affordable_with_plan,installments,2024-03-18:11902106.67|2024-04-18:11902106.67|2024-05-19:11902106.67,2024-04-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_50,43900.0,affordable_now,full_payment,2025-08-06:43900.0,2025-08-06,none,Pay INR 43 900.00 today. The forecast keeps the minimum balance protected.
+request_51,2191000.0,affordable_now,full_payment,2026-01-03:2191000.0,2026-01-03,none,Pay IDR 2 191 000.00 today. The forecast keeps the minimum balance protected.
+request_52,28870.0,affordable_now,full_payment,2024-06-05:28870.0,2024-06-05,none,Pay INR 28 870.00 today. The forecast keeps the minimum balance protected.
+request_53,1699.2,affordable_with_plan,installments,2025-11-21:589.06|2025-12-19:589.06|2026-01-16:589.06,2025-11-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_54,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_55,218600.0,affordable_with_plan,installments,2026-06-11:75781.33|2026-07-12:75781.33|2026-08-12:75781.33,2026-06-08,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_56,881.56,affordable_with_plan,installments,2025-02-03:458.42|2025-03-03:458.42,2025-02-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_57,44613.61,affordable_later,wait,2026-05-05:61446.0,2026-05-05,none,Wait until 2026-05-05 to pay the full amount without breaching the minimum balance.
+request_58,16226000.0,affordable_now,full_payment,2024-12-07:16226000.0,2024-12-07,none,Pay IDR 16 226 000.00 today. The forecast keeps the minimum balance protected.
+request_59,140600.0,affordable_with_plan,installments,2025-05-07:48741.33|2025-06-04:48741.33|2025-07-02:48741.33,2025-05-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_60,199.89,affordable_now,full_payment,2026-01-06:199.89,2026-01-06,none,Pay USD 199.89 today. The forecast keeps the minimum balance protected.
+request_61,29062.0,affordable_with_plan,installments,2024-03-17:10074.83|2024-04-17:10074.83|2024-05-18:10074.83,2024-03-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_62,404.23,affordable_now,full_payment,2025-08-05:404.23,2025-08-05,none,Pay USD 404.23 today. The forecast keeps the minimum balance protected.
+request_63,163607.67,affordable_with_plan,partial_payment,2026-07-07:163607.6728925109|2026-07-15:180292.3271074891,2026-07-15,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_64,63700.0,affordable_with_plan,installments,2024-06-11:22082.67|2024-07-12:22082.67|2024-08-12:22082.67,2024-06-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_65,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_66,22200.0,affordable_now,full_payment,2026-04-03:22200.0,2026-04-03,none,Pay INR 22 200.00 today. The forecast keeps the minimum balance protected.
+request_67,1602.97,affordable_later,wait,2024-09-15:2094.0,2024-09-15,none,Wait until 2024-09-15 to pay the full amount without breaching the minimum balance.
+request_68,2091.6,affordable_with_plan,installments,2025-02-14:725.09|2025-03-14:725.09|2025-04-11:725.09,2025-02-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_69,529.1,affordable_now,full_payment,2026-01-04:529.1,2026-01-04,none,Pay EUR 529.10 today. The forecast keeps the minimum balance protected.
+request_70,198959.32,affordable_later,wait,2025-01-05:243900.0,2025-01-05,none,Wait until 2025-01-05 to pay the full amount without breaching the minimum balance.
+request_71,11933412.38,not_affordable,not_recommended,none,2025-08-01,none,Wait until 2025-08-01 to pay the full amount without breaching the minimum balance.
+request_72,11330.0,affordable_now,full_payment,2026-07-05:11330.0,2026-07-05,none,Pay ZAR 11 330.00 today. The forecast keeps the minimum balance protected.
+request_73,71400.0,affordable_now,full_payment,2023-01-20:71400.0,2023-01-20,none,Pay INR 71 400.00 today. The forecast keeps the minimum balance protected.
+request_74,5010.0,affordable_now,full_payment,2025-08-04:5010.0,2025-08-04,none,Pay ZAR 5 010.00 today. The forecast keeps the minimum balance protected.
+request_75,28270.0,affordable_with_plan,installments,2026-04-09:9800.27|2026-05-09:9800.27|2026-06-08:9800.27,2026-04-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_76,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_77,60700.0,affordable_now,full_payment,2025-11-05:60700.0,2025-11-05,none,Pay INR 60 700.00 today. The forecast keeps the minimum balance protected.
+request_78,50200.0,affordable_now,full_payment,2025-10-02:50200.0,2025-10-02,none,Pay INR 50 200.00 today. The forecast keeps the minimum balance protected.
+request_79,1616.08,affordable_with_plan,partial_payment,2024-09-04:1616.082856782898|2024-09-15:535.5171432171019,2024-09-15,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_80,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_81,2076.0,affordable_now,full_payment,2026-07-03:2076.0,2026-07-03,none,Pay USD 2 076.00 today. The forecast keeps the minimum balance protected.
+request_82,1405.2,affordable_now,full_payment,2024-12-05:1405.2,2024-12-05,none,Pay USD 1 405.20 today. The forecast keeps the minimum balance protected.
+request_83,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_84,95400.0,affordable_now,full_payment,2026-04-04:95400.0,2026-04-04,none,Pay INR 95 400.00 today. The forecast keeps the minimum balance protected.
+request_85,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_86,46300.0,affordable_now,full_payment,2025-08-03:46300.0,2025-08-03,none,Pay INR 46 300.00 today. The forecast keeps the minimum balance protected.
+request_87,193709.39,not_affordable,not_recommended,none,2026-04-05,none,Wait until 2026-04-05 to pay the full amount without breaching the minimum balance.
+request_88,26092.0,affordable_with_plan,installments,2024-06-14:9045.23|2024-07-15:9045.23|2024-08-15:9045.23,2024-06-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_89,13755999.99,affordable_with_plan,installments,2025-11-18:4768746.67|2025-12-16:4768746.67|2026-01-13:4768746.67,2025-11-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_90,2560.0,affordable_now,full_payment,2026-07-06:2560.0,2026-07-06,none,Pay ZAR 2 560.00 today. The forecast keeps the minimum balance protected.
+request_91,1927.2,affordable_now,full_payment,2024-09-03:1927.2,2024-09-03,none,Pay EUR 1 927.20 today. The forecast keeps the minimum balance protected.
+request_92,34034.0,affordable_now,full_payment,2025-02-05:34034.0,2025-02-05,none,Pay ZAR 34 034.00 today. The forecast keeps the minimum balance protected.
+request_93,1729.2,affordable_now,full_payment,2026-04-07:1729.2,2026-04-07,none,Pay USD 1 729.20 today. The forecast keeps the minimum balance protected.
+request_94,572.0,affordable_now,full_payment,2024-12-04:572.0,2024-12-04,none,Pay EUR 572.00 today. The forecast keeps the minimum balance protected.
+request_95,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_96,90200.0,affordable_with_plan,installments,2026-01-10:31269.33|2026-02-09:31269.33|2026-03-11:31269.33,2026-01-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_97,23496.0,affordable_with_plan,installments,2024-03-19:8145.28|2024-04-19:8145.28|2024-05-20:8145.28,2024-03-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_98,27148.0,affordable_now,full_payment,2025-08-07:27148.0,2025-08-07,none,Pay ZAR 27 148.00 today. The forecast keeps the minimum balance protected.
+request_99,18062.0,affordable_now,full_payment,2026-07-04:18062.0,2026-07-04,none,Pay ZAR 18 062.00 today. The forecast keeps the minimum balance protected.
+request_100,37114.0,affordable_with_plan,installments,2024-06-13:12866.19|2024-07-14:12866.19|2024-08-14:12866.19,2024-06-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_101,143500.0,affordable_now,full_payment,2025-11-03:143500.0,2025-11-03,none,Pay INR 143 500.00 today. The forecast keeps the minimum balance protected.
+request_102,1716.0,affordable_with_plan,installments,2026-04-05:594.88|2026-05-05:594.88|2026-06-04:594.88,2026-04-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_103,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_104,17204.0,affordable_now,full_payment,2025-02-04:17204.0,2025-02-04,none,Pay ZAR 17 204.00 today. The forecast keeps the minimum balance protected.
+request_105,53500.0,affordable_now,full_payment,2026-06-08:53500.0,2026-06-08,none,Pay INR 53 500.00 today. The forecast keeps the minimum balance protected.
+request_106,2207.7,affordable_now,full_payment,2024-12-03:2207.7,2024-12-03,none,Pay EUR 2 207.70 today. The forecast keeps the minimum balance protected.
+request_107,2534.4,affordable_with_plan,installments,2025-05-08:878.59|2025-06-05:878.59|2025-07-03:878.59,2025-05-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_108,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_109,1863.4,affordable_with_plan,installments,2024-03-18:645.98|2024-04-18:645.98|2024-05-19:645.98,2024-03-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_110,22352.0,affordable_with_plan,installments,2025-08-06:7748.69|2025-09-03:7748.69|2025-10-01:7748.69,2025-08-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_111,16625000.0,affordable_now,full_payment,2026-04-03:16625000.0,2026-04-03,none,Pay IDR 16 625 000.00 today. The forecast keeps the minimum balance protected.
+request_112,271.7,affordable_now,full_payment,2024-06-05:271.7,2024-06-05,none,Pay EUR 271.70 today. The forecast keeps the minimum balance protected.
+request_113,36500.0,affordable_now,full_payment,2026-09-04:36500.0,2026-09-04,none,Pay INR 36 500.00 today. The forecast keeps the minimum balance protected.
+request_114,65300.0,affordable_now,full_payment,2026-01-04:65300.0,2026-01-04,none,Pay INR 65 300.00 today. The forecast keeps the minimum balance protected.
+request_115,52493.77,affordable_later,wait,2024-11-05:80500.0,2024-11-05,none,Wait until 2024-11-05 to pay the full amount without breaching the minimum balance.
+request_116,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_117,880.0,affordable_now,full_payment,2026-07-05:880.0,2026-07-05,none,Pay EUR 880.00 today. The forecast keeps the minimum balance protected.
+request_118,738.1,affordable_with_plan,installments,2024-12-07:255.87|2025-01-07:255.87|2025-02-07:255.87,2024-12-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_119,184724.21,affordable_with_plan,installments,2025-05-18:70546.67|2025-06-15:70546.67|2025-07-13:70546.67,2025-06-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_120,7714000.0,affordable_now,full_payment,2026-04-06:7714000.0,2026-04-06,none,Pay IDR 7 714 000.00 today. The forecast keeps the minimum balance protected.
+request_121,633.6,affordable_now,full_payment,2024-03-03:633.6,2024-03-03,none,Pay USD 633.60 today. The forecast keeps the minimum balance protected.
+request_122,20557999.98,affordable_with_plan,installments,2025-08-05:7126773.33|2025-09-02:7126773.33|2025-09-30:7126773.33,2025-08-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_123,4076000.0,affordable_now,full_payment,2026-01-07:4076000.0,2026-01-07,none,Pay IDR 4 076 000.00 today. The forecast keeps the minimum balance protected.
+request_124,3104.2,affordable_with_plan,installments,2024-06-11:1076.12|2024-07-12:1076.12|2024-08-12:1076.12,2024-06-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_125,6468.0,affordable_now,full_payment,2025-11-06:6468.0,2025-11-06,none,Pay ZAR 6 468.00 today. The forecast keeps the minimum balance protected.
+request_126,159600.0,affordable_now,full_payment,2026-07-03:159600.0,2026-07-03,none,Pay INR 159 600.00 today. The forecast keeps the minimum balance protected.
+request_127,23980.0,affordable_now,full_payment,2024-09-05:23980.0,2024-09-05,none,Pay ZAR 23 980.00 today. The forecast keeps the minimum balance protected.
+request_128,25168.0,affordable_now,full_payment,2025-02-07:25168.0,2025-02-07,none,Pay ZAR 25 168.00 today. The forecast keeps the minimum balance protected.
+request_129,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_130,1807.01,affordable_later,wait,2025-01-05:1978.8,2025-01-05,none,Wait until 2025-01-05 to pay the full amount without breaching the minimum balance.
+request_131,1855.2,affordable_with_plan,installments,2025-05-06:643.14|2025-06-03:643.14|2025-07-01:643.14,2025-05-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_132,379.86,affordable_now,full_payment,2026-01-05:379.86,2026-01-05,none,Pay USD 379.86 today. The forecast keeps the minimum balance protected.
+request_133,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_134,21831000.0,affordable_now,full_payment,2025-08-04:21831000.0,2025-08-04,none,Pay IDR 21 831 000.00 today. The forecast keeps the minimum balance protected.
+request_135,304.8,affordable_now,full_payment,2026-07-06:304.8,2026-07-06,none,Pay USD 304.80 today. The forecast keeps the minimum balance protected.
+request_136,560.4,affordable_now,full_payment,2024-06-03:560.4,2024-06-03,none,Pay USD 560.40 today. The forecast keeps the minimum balance protected.
+request_137,80100.0,affordable_now,full_payment,2025-11-05:80100.0,2025-11-05,none,Pay INR 80 100.00 today. The forecast keeps the minimum balance protected.
+request_138,1256.94,affordable_with_plan,installments,2026-04-07:435.74|2026-05-05:435.74|2026-06-02:435.74,2026-04-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_139,2316.0,affordable_with_plan,installments,2024-09-07:802.88|2024-10-08:802.88|2024-11-08:802.88,2024-09-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_140,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_141,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_142,1263.6,affordable_now,full_payment,2024-12-05:1263.6,2024-12-05,none,Pay USD 1 263.60 today. The forecast keeps the minimum balance protected.
+request_143,12584.0,affordable_now,full_payment,2025-05-07:12584.0,2025-05-07,none,Pay ZAR 12 584.00 today. The forecast keeps the minimum balance protected.
+request_144,233.34,affordable_now,full_payment,2026-07-04:233.34,2026-07-04,none,Pay USD 233.34 today. The forecast keeps the minimum balance protected.
+request_145,198652.88,affordable_with_plan,installments,2024-03-20:75365.33|2024-04-20:75365.33|2024-05-21:75365.33,2024-04-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_146,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_147,1129.7,affordable_with_plan,installments,2026-04-08:391.63|2026-05-08:391.63|2026-06-07:391.63,2026-04-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_148,22242.0,affordable_with_plan,installments,2024-06-14:7710.56|2024-07-15:7710.56|2024-08-15:7710.56,2024-06-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_149,36652.0,affordable_with_plan,installments,2025-11-18:12706.03|2025-12-16:12706.03|2026-01-13:12706.03,2025-11-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_150,496.1,affordable_with_plan,installments,2026-01-06:171.98|2026-02-05:171.98|2026-03-07:171.98,2026-01-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_151,26999000.0,affordable_now,full_payment,2024-09-03:26999000.0,2024-09-03,none,Pay IDR 26 999 000.00 today. The forecast keeps the minimum balance protected.
+request_152,13882.0,affordable_with_plan,installments,2025-02-12:4812.43|2025-03-12:4812.43|2025-04-09:4812.43,2025-02-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_153,1169.84,not_affordable,not_recommended,none,2026-10-05,none,Wait until 2026-10-05 to pay the full amount without breaching the minimum balance.
+request_154,1625.8,affordable_with_plan,installments,2024-12-04:563.61|2025-01-04:563.61|2025-02-04:563.61,2024-12-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_155,112500.0,affordable_now,full_payment,2025-05-06:112500.0,2025-05-06,none,Pay INR 112 500.00 today. The forecast keeps the minimum balance protected.
+request_156,27387.57,affordable_later,wait,2026-06-02:43076.0,2026-06-02,none,Wait until 2026-06-02 to pay the full amount without breaching the minimum balance.
+request_157,19528583.52,affordable_later,wait,2024-04-04:23503000.0,2024-04-04,none,Wait until 2024-04-04 to pay the full amount without breaching the minimum balance.
+request_158,242600.0,affordable_with_plan,installments,2025-08-07:84101.33|2025-09-04:84101.33|2025-10-02:84101.33,2025-08-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_159,13398.0,affordable_now,full_payment,2026-01-04:13398.0,2026-01-04,none,Pay ZAR 13 398.00 today. The forecast keeps the minimum balance protected.
+request_160,1246.3,affordable_with_plan,installments,2024-06-13:432.05|2024-07-14:432.05|2024-08-14:432.05,2024-06-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_161,21204000.0,affordable_now,full_payment,2025-11-03:21204000.0,2025-11-03,none,Pay IDR 21 204 000.00 today. The forecast keeps the minimum balance protected.
+request_162,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_163,19303999.98,affordable_with_plan,installments,2024-09-10:6692053.33|2024-10-11:6692053.33|2024-11-11:6692053.33,2024-09-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_164,27017999.97,affordable_with_plan,installments,2025-02-11:9366240.0|2025-03-11:9366240.0|2025-04-08:9366240.0,2025-02-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_165,80600.0,affordable_now,full_payment,2026-04-06:80600.0,2026-04-06,none,Pay INR 80 600.00 today. The forecast keeps the minimum balance protected.
+request_166,2907.6,affordable_with_plan,installments,2024-12-03:1007.97|2025-01-03:1007.97|2025-02-03:1007.97,2024-12-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_167,43802.0,affordable_now,full_payment,2025-05-05:43802.0,2025-05-05,none,Pay ZAR 43 802.00 today. The forecast keeps the minimum balance protected.
+request_168,49380.0,affordable_with_plan,partial_payment,2026-01-07:49379.99995401129|2026-01-07:4.598870873451233e-05,2026-01-07,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_169,41976.0,affordable_now,full_payment,2024-03-04:41976.0,2024-03-04,none,Pay ZAR 41 976.00 today. The forecast keeps the minimum balance protected.
+request_170,36935999.97,affordable_with_plan,installments,2025-08-06:12804480.0|2025-09-03:12804480.0|2025-10-01:12804480.0,2025-08-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_171,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_172,10200.0,affordable_with_plan,installments,2024-06-05:5304.0|2024-07-03:5304.0,2024-06-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_173,113000.0,affordable_with_plan,installments,2025-11-21:39173.33|2025-12-19:39173.33|2026-01-16:39173.33,2025-11-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_174,1146.2,affordable_with_plan,installments,2026-04-04:397.35|2026-05-04:397.35|2026-06-03:397.35,2026-04-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_175,2346.3,affordable_now,full_payment,2024-09-06:2346.3,2024-09-06,none,Pay EUR 2 346.30 today. The forecast keeps the minimum balance protected.
+request_176,1095.99,not_affordable,not_recommended,none,2025-03-05,none,Wait until 2025-03-05 to pay the full amount without breaching the minimum balance.
+request_177,1017.6,affordable_now,full_payment,2026-01-05:1017.6,2026-01-05,none,Pay USD 1 017.60 today. The forecast keeps the minimum balance protected.
+request_178,2938.1,affordable_with_plan,installments,2024-12-07:1018.54|2025-01-07:1018.54|2025-02-07:1018.54,2024-12-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_179,41648000.0,affordable_now,full_payment,2025-05-04:41648000.0,2025-05-04,none,Pay IDR 41 648 000.00 today. The forecast keeps the minimum balance protected.
+request_180,66500.0,affordable_now,full_payment,2026-07-06:66500.0,2026-07-06,none,Pay INR 66 500.00 today. The forecast keeps the minimum balance protected.
+request_181,2256.01,affordable_later,wait,2024-04-02:5059.2,2024-04-02,none,Wait until 2024-04-02 to pay the full amount without breaching the minimum balance.
+request_182,65714.0,affordable_now,full_payment,2025-08-05:65714.0,2025-08-05,none,Pay ZAR 65 714.00 today. The forecast keeps the minimum balance protected.
+request_183,26865999.97,affordable_with_plan,installments,2026-04-10:9313546.67|2026-05-10:9313546.67|2026-06-09:9313546.67,2026-04-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_184,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_185,1257.3,affordable_now,full_payment,2025-11-06:1257.3,2025-11-06,none,Pay EUR 1 257.30 today. The forecast keeps the minimum balance protected.
+request_186,26554.0,affordable_now,full_payment,2026-01-03:26554.0,2026-01-03,none,Pay ZAR 26 554.00 today. The forecast keeps the minimum balance protected.
+request_187,131340.74,affordable_later,wait,2024-10-05:187500.0,2024-10-05,none,Wait until 2024-10-05 to pay the full amount without breaching the minimum balance.
+request_188,1483.44,not_affordable,not_recommended,none,2025-04-08,none,Wait until 2025-04-08 to pay the full amount without breaching the minimum balance.
+request_189,488.4,affordable_now,full_payment,2026-07-04:488.4,2026-07-04,none,Pay EUR 488.40 today. The forecast keeps the minimum balance protected.
+request_190,2546.25,affordable_later,wait,2024-12-15:2557.5,2024-12-15,none,Wait until 2024-12-15 to pay the full amount without breaching the minimum balance.
+request_191,664.4,affordable_now,full_payment,2025-05-03:664.4,2025-05-03,none,Pay EUR 664.40 today. The forecast keeps the minimum balance protected.
+request_192,982.17,affordable_later,wait,2026-05-05:2046.0,2026-05-05,none,Wait until 2026-05-05 to pay the full amount without breaching the minimum balance.
+request_193,948.4,affordable_with_plan,installments,2024-03-21:420.23|2024-04-21:420.23|2024-05-22:420.23,2024-04-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_194,132800.0,affordable_now,full_payment,2025-08-04:132800.0,2025-08-04,none,Pay INR 132 800.00 today. The forecast keeps the minimum balance protected.
+request_195,1170.4,affordable_with_plan,installments,2026-01-09:405.74|2026-02-08:405.74|2026-03-10:405.74,2026-01-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_196,762.3,affordable_now,full_payment,2024-06-03:762.3,2024-06-03,none,Pay EUR 762.30 today. The forecast keeps the minimum balance protected.
+request_197,50938999.95,affordable_with_plan,installments,2025-11-19:17658853.33|2025-12-17:17658853.33|2026-01-14:17658853.33,2025-11-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_198,185800.0,affordable_now,full_payment,2026-07-07:185800.0,2026-07-07,none,Pay INR 185 800.00 today. The forecast keeps the minimum balance protected.
+request_199,23673999.98,affordable_with_plan,installments,2024-09-07:8206986.67|2024-10-08:8206986.67|2024-11-08:8206986.67,2024-09-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_200,21717000.0,affordable_now,full_payment,2025-02-06:21717000.0,2025-02-06,none,Pay IDR 21 717 000.00 today. The forecast keeps the minimum balance protected.
+request_201,23997000.0,affordable_now,full_payment,2026-04-03:23997000.0,2026-04-03,none,Pay IDR 23 997 000.00 today. The forecast keeps the minimum balance protected.
+request_202,123900.0,affordable_now,full_payment,2024-12-05:123900.0,2024-12-05,none,Pay INR 123 900.00 today. The forecast keeps the minimum balance protected.
+request_203,1442.1,affordable_with_plan,installments,2025-05-10:499.93|2025-06-07:499.93|2025-07-05:499.93,2025-05-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_204,588.74,affordable_now,full_payment,2026-01-04:588.74,2026-01-04,none,Pay EUR 588.74 today. The forecast keeps the minimum balance protected.
+request_205,10621000.0,affordable_now,full_payment,2024-03-06:10621000.0,2024-03-06,none,Pay IDR 10 621 000.00 today. The forecast keeps the minimum balance protected.
+request_206,1404.7,affordable_with_plan,installments,2025-08-03:486.96|2025-08-31:486.96|2025-09-28:486.96,2025-08-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_207,11830.0,affordable_now,full_payment,2026-07-05:11830.0,2026-07-05,none,Pay ZAR 11 830.00 today. The forecast keeps the minimum balance protected.
+request_208,4413000.0,affordable_now,full_payment,2024-06-07:4413000.0,2024-06-07,none,Pay IDR 4 413 000.00 today. The forecast keeps the minimum balance protected.
+request_209,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_210,1360.02,affordable_with_plan,installments,2026-04-06:471.48|2026-05-04:471.48|2026-06-01:471.48,2026-04-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_211,1788.6,affordable_now,full_payment,2024-09-03:1788.6,2024-09-03,none,Pay EUR 1 788.60 today. The forecast keeps the minimum balance protected.
+request_212,38853966.64,not_affordable,not_recommended,none,2025-05-06,none,Wait until 2025-05-06 to pay the full amount without breaching the minimum balance.
+request_213,3362.4,affordable_with_plan,installments,2026-01-21:1165.63|2026-02-20:1165.63|2026-03-22:1165.63,2026-01-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_214,69750.0,affordable_with_plan,installments,2024-12-04:36270.0|2025-01-01:36270.0,2024-12-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_215,29986.0,affordable_with_plan,installments,2025-05-09:10395.15|2025-06-06:10395.15|2025-07-04:10395.15,2025-05-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_216,1776.72,not_affordable,not_recommended,none,2026-10-01,none,Wait until 2026-10-01 to pay the full amount without breaching the minimum balance.
+request_217,37180.0,affordable_with_plan,installments,2024-03-19:12889.07|2024-04-19:12889.07|2024-05-20:12889.07,2024-03-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_218,48154978.9,affordable_with_plan,installments,2025-08-07:21195893.33|2025-09-04:21195893.33|2025-10-02:21195893.33,2025-08-15,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_219,1673.1,affordable_with_plan,installments,2026-04-07:580.01|2026-05-07:580.01|2026-06-06:580.01,2026-04-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_220,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_221,109800.0,affordable_now,full_payment,2025-11-03:109800.0,2025-11-03,none,Pay INR 109 800.00 today. The forecast keeps the minimum balance protected.
+request_222,34078.0,affordable_now,full_payment,2026-01-05:34078.0,2026-01-05,none,Pay ZAR 34 078.00 today. The forecast keeps the minimum balance protected.
+request_223,898.7,affordable_now,full_payment,2024-09-07:898.7,2024-09-07,none,Pay EUR 898.70 today. The forecast keeps the minimum balance protected.
+request_224,10326999.99,affordable_with_plan,installments,2025-02-04:5370040.0|2025-03-04:5370040.0,2025-02-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_225,22058999.98,affordable_with_plan,installments,2026-07-20:7647120.0|2026-08-19:7647120.0|2026-09-18:7647120.0,2026-07-06,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_226,157000.0,affordable_now,full_payment,2024-12-03:157000.0,2024-12-03,none,Pay INR 157 000.00 today. The forecast keeps the minimum balance protected.
+request_227,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_228,25717462.38,not_affordable,not_recommended,none,2026-07-06,none,Wait until 2026-07-06 to pay the full amount without breaching the minimum balance.
+request_229,1193.08,affordable_with_plan,installments,2024-03-18:529.29|2024-04-18:529.29|2024-05-19:529.29,2024-04-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_230,3537.6,affordable_now,full_payment,2025-08-06:3537.6,2025-08-06,none,Pay EUR 3 537.60 today. The forecast keeps the minimum balance protected.
+request_231,35706.0,affordable_with_plan,installments,2026-01-06:12378.08|2026-02-05:12378.08|2026-03-07:12378.08,2026-01-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_232,1970.1,affordable_now,full_payment,2024-06-05:1970.1,2024-06-05,none,Pay EUR 1 970.10 today. The forecast keeps the minimum balance protected.
+request_233,6240999.99,affordable_with_plan,installments,2025-11-14:3245320.0|2025-12-15:3245320.0,2025-11-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_234,767.43,affordable_later,wait,2026-09-02:1213.3,2026-09-02,none,Wait until 2026-09-02 to pay the full amount without breaching the minimum balance.
+request_235,967.2,affordable_now,full_payment,2024-09-06:967.2,2024-09-06,none,Pay USD 967.20 today. The forecast keeps the minimum balance protected.
+request_236,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_237,23826000.0,affordable_now,full_payment,2026-04-05:23826000.0,2026-04-05,none,Pay IDR 23 826 000.00 today. The forecast keeps the minimum balance protected.
+request_238,663.6,affordable_with_plan,installments,2024-12-07:230.05|2025-01-07:230.05|2025-02-07:230.05,2024-12-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_239,642.0,affordable_now,full_payment,2025-05-04:642.0,2025-05-04,none,Pay USD 642.00 today. The forecast keeps the minimum balance protected.
+request_240,76013.85,affordable_with_plan,partial_payment,2026-01-06:76013.84994797409|2026-02-05:25186.150052025914,2026-02-05,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_241,21051999.98,affordable_with_plan,installments,2024-03-17:7298026.67|2024-04-17:7298026.67|2024-05-18:7298026.67,2024-03-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_242,876.94,not_affordable,not_recommended,none,2025-11-03,none,Wait until 2025-11-03 to pay the full amount without breaching the minimum balance.
+request_243,17468.0,affordable_now,full_payment,2026-07-07:17468.0,2026-07-07,none,Pay ZAR 17 468.00 today. The forecast keeps the minimum balance protected.
+request_244,49918.0,affordable_now,full_payment,2024-06-04:49918.0,2024-06-04,none,Pay ZAR 49 918.00 today. The forecast keeps the minimum balance protected.
+request_245,112427.41,affordable_later,wait,2025-12-06:128500.0,2025-12-06,none,Wait until 2025-12-06 to pay the full amount without breaching the minimum balance.
+request_246,64086.0,affordable_with_plan,installments,2026-04-03:22216.48|2026-05-03:22216.48|2026-06-02:22216.48,2026-04-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_247,1059.3,affordable_now,full_payment,2024-09-05:1059.3,2024-09-05,none,Pay EUR 1 059.30 today. The forecast keeps the minimum balance protected.
+request_248,1965.6,affordable_with_plan,partial_payment,2025-02-07:1965.5999981693922|2025-02-07:1.8306077436136547e-06,2025-02-07,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_249,617.05,affordable_later,wait,2026-02-03:643.2,2026-02-03,none,Wait until 2026-02-03 to pay the full amount without breaching the minimum balance.
+request_250,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_251,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_252,0.0,not_affordable,not_recommended,none,,none,No eligible payment option keeps the minimum balance protected within the forecast.
+request_253,2840.2,affordable_with_plan,installments,2024-03-21:984.6|2024-04-21:984.6|2024-05-22:984.6,2024-03-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_254,2616.02,affordable_later,wait,2025-10-03:3535.2,2025-10-03,none,Wait until 2025-10-03 to pay the full amount without breaching the minimum balance.
+request_255,3345000.0,affordable_now,full_payment,2026-04-06:3345000.0,2026-04-06,none,Pay IDR 3 345 000.00 today. The forecast keeps the minimum balance protected.
+request_256,218700.0,affordable_with_plan,installments,2024-06-10:75816.0|2024-07-11:75816.0|2024-08-11:75816.0,2024-06-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_257,1352.4,affordable_now,full_payment,2025-11-05:1352.4,2025-11-05,none,Pay USD 1 352.40 today. The forecast keeps the minimum balance protected.
+request_258,1113.6,affordable_now,full_payment,2026-01-07:1113.6,2026-01-07,none,Pay USD 1 113.60 today. The forecast keeps the minimum balance protected.
+request_259,935.0,affordable_now,full_payment,2024-09-04:935.0,2024-09-04,none,Pay EUR 935.00 today. The forecast keeps the minimum balance protected.
+request_260,26539218.34,affordable_with_plan,partial_payment,2025-02-06:26539218.33712235|2025-02-15:25539781.66287765,2025-02-15,none,Cover as much as is safe today and complete the rest when the balance is forecast to recover.
+request_261,1830.4,affordable_now,full_payment,2026-07-03:1830.4,2026-07-03,none,Pay EUR 1 830.40 today. The forecast keeps the minimum balance protected.
+request_262,9236000.0,affordable_now,full_payment,2024-12-05:9236000.0,2024-12-05,none,Pay IDR 9 236 000.00 today. The forecast keeps the minimum balance protected.
+request_263,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_264,76022.85,affordable_later,wait,2026-05-04:111300.0,2026-05-04,none,Wait until 2026-05-04 to pay the full amount without breaching the minimum balance.
+request_265,45970.0,affordable_now,full_payment,2024-03-06:45970.0,2024-03-06,none,Pay INR 45 970.00 today. The forecast keeps the minimum balance protected.
+request_266,935.0,affordable_with_plan,installments,2025-08-03:324.13|2025-08-31:324.13|2025-09-28:324.13,2025-08-03,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_267,1925.0,affordable_with_plan,installments,2026-01-08:667.33|2026-02-07:667.33|2026-03-09:667.33,2026-01-05,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_268,2426.6,affordable_with_plan,installments,2024-06-14:841.22|2024-07-15:841.22|2024-08-15:841.22,2024-06-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_269,15490.0,affordable_now,full_payment,2025-11-04:15490.0,2025-11-04,none,Pay ZAR 15 490.00 today. The forecast keeps the minimum balance protected.
+request_270,0.0,not_affordable,not_recommended,none,,none,No safe payment plan remains within the forecast and the user’s minimum balance requirement.
+request_271,91300.0,affordable_now,full_payment,2024-09-03:91300.0,2024-09-03,none,Pay INR 91 300.00 today. The forecast keeps the minimum balance protected.
+request_272,11531457.94,affordable_with_plan,installments,2025-02-12:4709466.67|2025-03-12:4709466.67|2025-04-09:4709466.67,2025-03-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_273,15860999.99,affordable_with_plan,installments,2026-04-07:5498480.0|2026-05-05:5498480.0|2026-06-02:5498480.0,2026-04-07,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_274,2713.7,affordable_with_plan,installments,2024-12-04:940.75|2025-01-04:940.75|2025-02-04:940.75,2024-12-04,none,The installment schedule is the safest eligible method while preserving the minimum balance.
+request_275,15884000.0,affordable_now,full_payment,2025-05-06:15884000.0,2025-05-06,none,Pay IDR 15 884 000.00 today. The forecast keeps the minimum balance protected.
